@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: ft_linear_regression
+Version: 0.1.0
+Summary: The ft_linear_regression project from 42
+Requires-Python: >=3.13
+Description-Content-Type: text/markdown
+Requires-Dist: colorlog
+Provides-Extra: dev

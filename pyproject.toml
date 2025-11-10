@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ft_linear_regression"
+version = "0.1.0"
+description = "The ft_linear_regression project from 42"
+readme = "README.md"
+requires-python = ">=3.13"
+
+dependencies = [
+    "colorlog"
+]
+
+[project.optional-dependencies]
+dev = [
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ft_linear_regression*"]
+
+[project.scripts]
+train = "ft_linear_regression.train:main_trainingq"
