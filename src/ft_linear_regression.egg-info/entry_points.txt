@@ -1,2 +1,0 @@
-[console_scripts]
-train = ft_linear_regression.train:main_training
