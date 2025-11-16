@@ -6,16 +6,20 @@ NB_ITERATION = 1000
 
 class TrainLinear:
 
-	def __init__(self):
-		self.theta0 = 0
-		self.theta1 = 0
+	def __init__(self, X_train=None):
+		self.T0 = 0
+		self.T1 = 0
 
-		self.data_points = None
+		self.X_train = X_train
 
 	def run(self):
-		i = 1
+		for iteration in range(NB_ITERATION):
+			self.linear_descent()
 
 	def linear_descent(self):
+		sum_error_T0 = 0
+		sum_error_T1 = 0
+
 		for points in self.data_points:
 			tmp_theta_0 =LEARNING_RATE
 
@@ -27,8 +31,8 @@ def parse_args():
 def main_training():
 	args = parse_args()
 	explore = Preprocessing(filename=args.file)
-	train_X = explore.extract()
-	print(train_X)
+	X_train = explore.extract()
+	print(X_train)
 	train = TrainLinear()
 	train.run()
 
