@@ -10,7 +10,8 @@ readme = "README.md"
 requires-python = ">=3.13"
 
 dependencies = [
-    "colorlog"
+    "colorlog",
+    "matplotlib"
 ]
 
 [project.optional-dependencies]
@@ -25,4 +26,5 @@ where = ["src"]
 include = ["ft_linear_regression*"]
 
 [project.scripts]
-train = "ft_linear_regression.train:main_trainingq"
+train = "ft_linear_regression.train:main_training"
+predict = "ft_linear_regression.predict:main_predict"
